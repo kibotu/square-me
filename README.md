@@ -82,4 +82,4 @@ The cropped image is saved with `-square` appended to the filename:
 
 ## Support
 If this saved you a few hours (or a few `if` statements), consider buying me a coffee. ☕
-<a href="https://www.buymeacoffee.com/" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="45" width="160"></a>
+<a href="https://www.buymeacoffee.com/kibotu" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="45" width="160"></a>
